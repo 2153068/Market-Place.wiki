@@ -81,3 +81,40 @@ _25 April 2021_
 This meeting was simply to discuss progress being made on each persons role in the project and how far they are with the work in Sprint 2.
 
 The next meeting will be during the weekend due to Sprint 2 nearly being due so we can discuss progress further.
+
+***
+
+_09 May 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Moshe Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi
+* Sisonke Msezane
+* Sithole Tawanda
+
+**Members missing:**
+
+* None
+
+Talking about what we’ve done throughout this sprint and making sure everything is ready for tomorrow.
+
+GitHub badges have been setup, but not Travis CI yet.
+
+Yaakov explaining the Firebase database and explaining how he intends on linking it up with the browser (To link the database and market place together).
+
+We spent time this meeting discussing what we’ll do for the end of Sprint 2 meeting.
+
+We went through the rubric and explained what parts were done and not done.
+
+* Proof of Scrum: Notes had been taken of every meeting and uploaded to the wiki
+* Requirements Analysis Document: Notes taken on Taiga
+* Software Architecture and Design: Section written on the taiga wiki
+* Software Sprint: Nearly complete, aiming to finish by tomorrow
+* Continuous Integration: We have the Travis CI badges setup
+* Test Driven Development: We currently have no tests or even the badge from Sprint 1 setup yet
+
+Lastly, we're setting up a more consistent meeting schedule for sprint 3, due to complications we were unable to meet much throughout this sprint.
