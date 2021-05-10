@@ -19,7 +19,7 @@ The Market-place is an online store, designed to help people access products eas
 
 
 ## Registration and Login
-On registration, user must create profile, with an email address that does not exist in the system. The password entered by user upon registration must exceed a minimum number of characters which is the encrypted. The information is they saved on firebase. When user logs in, the information entered is compared to the information that was saved on firebase.
+On registration, user must create profile, with an email address that does not exist in the system. The password entered by user upon registration must exceed a minimum number of characters which is then encrypted. The information is there saved on firebase. When user logs in, the information entered is compared to the information that was saved on firebase.
 
 ## View product and add to cart
 The user is able to view the product at hand, see the price and see product description if available. The user must then add the product to cart if they wish to purchase it. 
