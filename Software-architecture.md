@@ -1,7 +1,7 @@
 ![](aa4b94bc64c10157b8945891b387174d66c81bf3)# INTRODUCTION :
 The Market-place is an online store, designed to help people access products easier. This document will provide an overview of market-place, the functionalities of it, decisions made to make it better and challenges faced when making the app
 
-# GOALS AND CONTRAINS
+# GOALS AND CONSTRAINTS
 - The web-based app needs to be able to create and save profiles, thus be able to capture and save login details. The passwords saved need to be encrypted so user accounts can be saved.
 - It needs to be have a cart so users can be able to add all the products they want to purchase and check the out at once.
 - It must have an online encrypted payment option, which might not be an easy task to achieve, so the it will stick to payment on delivery at the moment.
