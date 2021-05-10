@@ -1,4 +1,4 @@
-![](aa4b94bc64c10157b8945891b387174d66c81bf3)# INTRODUCTION:
+![](aa4b94bc64c10157b8945891b387174d66c81bf3)# INTRODUCTION :
 The Market-place is an online store, designed to help people access products easier. This document will provide an overview of market-place, the functionalities of it, decisions made to make it better and challenges faced when making the app
 
 # GOALS AND CONTRAINS
