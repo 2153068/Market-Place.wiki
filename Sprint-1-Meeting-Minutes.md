@@ -253,6 +253,39 @@ Missing both Travis CI and Code Badges.
 
 Soni suggests we try and have everything ready that we are still missing from Sprint 1 that we need to get down now like the Badges.
 
+## Sprint Retrospective
+
+_14 April 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Moshe Brill
+* Sithole Tawanda
+* Shan O’Neil (minutes writer)
+* Yaakov Brill (meetings organiser)
+* Sisonke Msezane
+
+**Members missing:**
+
+* Vusumzi Booi
+
+[Discord Daily Scrum](https://docdro.id/7W0zMOz)
+
+This meeting was spent discussing the Sprint Retrospective with our tutor and discussing how we’ll assign work and finish everything so that Sprint 1 is ready and finished for our meeting with Rylan
+
+_Meeting roles assigned after discussing the Sprint Retrospective:_
+
+* Expand the wiki documentation to include a top down view of how to use the program: Tawanda
+* Commits: Everyone needs to commit or if they can't tell us so we can make sure to credit their work on Taiga
+* Releases at the end of every Sprint: Shan in charge of putting out a release after every Sprint and making sure we always have the most updated release put out on GitHub.
+* Travis CI and Code badges on GitHub: Shlomo and Sisonke
+* Taiga updates and adding more features that we are working on to the backlog: Moshe
+
+_Things from the Sprint Retrospective that have already been fixed:_
+
+* Confused on the difference between a sprint retrospective and sprint planning/review: Shan updated the wiki's
+
 # Daily Scrums
 
 _6 April 2021_
@@ -351,36 +384,3 @@ Discussing the Taiga backlog + user stories, specifically wanting more things in
 Discussing Test Driven Design, specifically not having the badge yet for the marking rubric.
 
 Lastly, everyone is asked to push something to GitHub and contribute to GitHub. 
-
-***
-
-_14 April 2021_
-
-**Members present:**
-
-* Shlomo Brill
-* Moshe Brill
-* Sithole Tawanda
-* Shan O’Neil (minutes writer)
-* Yaakov Brill (meetings organiser)
-* Sisonke Msezane
-
-**Members missing:**
-
-* Vusumzi Booi
-
-[Discord Daily Scrum](https://docdro.id/7W0zMOz)
-
-This meeting was spent discussing the Sprint Retrospective with our tutor and discussing how we’ll assign work and finish everything so that Sprint 1 is ready and finished for our meeting with Rylan
-
-_Meeting roles assigned after discussing the Sprint Retrospective:_
-
-* Expand the wiki documentation to include a top down view of how to use the program: Tawanda
-* Commits: Everyone needs to commit or if they can't tell us so we can make sure to credit their work on Taiga
-* Releases at the end of every Sprint: Shan in charge of putting out a release after every Sprint and making sure we always have the most updated release put out on GitHub.
-* Travis CI and Code badges on GitHub: Shlomo and Sisonke
-* Taiga updates and adding more features that we are working on to the backlog: Moshe
-
-_Things from the Sprint Retrospective that have already been fixed:_
-
-* Confused on the difference between a sprint retrospective and sprint planning/review: Shan updated the wiki's
