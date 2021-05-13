@@ -33,6 +33,34 @@ Add a cart button to the homepage navigation bar, we can code it later to work l
 
 Product name, price, quantity, list of all the items added to the cart, buy button at the bottom of a cart button.
 
+# Backlog Refinement
+_19 April 2021_
+
+**Members present:**
+
+* Rylan Perumal (instructor)
+* Shlomo Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi (meetings organiser)
+
+**Members missing:**
+
+* Sisonke Msezane
+* Sithole Tawanda
+* Moshe Brill
+
+For the backlog refinement we aren't removing anything from the backlog, everything on it is still within reason and achieve-able.
+
+We moved all things relating to the homepage to Sprint 2's backlog.
+
+We'll be adding various features of the home page to the backlog as discussed in the planning 
+* Models
+* Categories on homepage
+* Clickable product images
+* Add to Cart Button
+* View All button
+ 
 # Sprint Retrospective
 
 _09 May 2021_
