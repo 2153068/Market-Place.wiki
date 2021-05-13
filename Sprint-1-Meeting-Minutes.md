@@ -22,7 +22,7 @@ None
 
 [Discord Registration and Login planning](https://docdro.id/1Uzf5Ae)
 
-## Second meeting on it
+## Second sprint planning meeting
 _09-April-2021_
 
 **Members present:**
