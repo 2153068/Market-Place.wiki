@@ -114,6 +114,21 @@ Otherwise the rest of the meeting was spent going over various things we've done
 
 # Daily Scrum
 
+_22 April 2021_
+
+* Shlomo Brill
+* Moshe Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi
+
+**Members missing:**
+
+* Sisonke Msezane
+* Sithole Tawanda
+
+Due to members missing we decided to move the meeting to Sunday.
+
 _25 April 2021_
 
 **Members present:**
@@ -160,3 +175,28 @@ _28 April 2021_
 This meeting was simply to discuss progress being made on each persons role in the project and how far they are with the work in Sprint 2.
 
 The next meeting will be during the weekend due to Sprint 2 nearly being due so we can discuss progress further.
+
+***
+
+_8 May 2021_
+
+Tawanda required help with the Software Architecture and asked someone with a better understanding of the system to explain to him the innerworkings of our project a bit better, Yaakov organized a meeting for the 9th (Sprint Retrospective)
+
+***
+
+_12 may 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Moshe Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+
+**Members missing:**
+
+* Vusumzi Booi
+* Sisonke Msezane
+* Sithole Tawanda
+
+Meeting cancelled due to too many members being missing. We also discussed how few daily scrums we had for sprint 2 and how going into sprint 3 we need to have more.
