@@ -98,6 +98,19 @@ Lastly, we're setting up a more consistent meeting schedule for sprint 3, due to
 
 ## Sprint Retrospective with Tutor
 
+**Members present:**
+
+* Shlomo Brill
+* Moshe Brill
+* Yaakov Brill
+* Vusumzi Booi
+* Sisonke Msezane
+* Sithole Tawanda
+
+**Members missing:**
+
+* Shan O’Neil (minutes writer)
+
 The Wiki Meeting Minutes wasn’t entirely correctly set up, the tutor goes over the proper format for it and cleared up some confusion related to it. Shan updated the meeting minutes.
 
 For the backlog we want it to be in the format "Who, what, why?".
