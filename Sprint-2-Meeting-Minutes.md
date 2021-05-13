@@ -70,6 +70,8 @@ We went through the rubric and explained what parts were done and not done.
 
 Lastly, we're setting up a more consistent meeting schedule for sprint 3, due to complications we were unable to meet much throughout this sprint.
 
+# Sprint Review
+
 # Daily Scrum
 
 _25 April 2021_
