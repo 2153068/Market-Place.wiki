@@ -50,16 +50,14 @@ _19 April 2021_
 * Sithole Tawanda
 * Moshe Brill
 
-For the backlog refinement we aren't removing anything from the backlog, everything on it is still within reason and achieve-able.
-
-We moved all things relating to the homepage to Sprint 2's backlog.
-
-We'll be adding various features of the home page to the backlog as discussed in the planning 
+We moved all features in the Backlog from Sprint 1 to be a user story for Sprint 2.
 * Models
 * Categories on homepage
 * Clickable product images
 * Add to Cart Button
 * View All button
+
+We also added a "Cart Icon" which allows the user to add all their items to a cart and click on the cart icon to view their full shopping cart and check it out to the backlog as well as a "Order History" button that lets the user see all past orders they've made using our online store to the backlog.
  
 # Sprint Retrospective
 
@@ -98,6 +96,20 @@ We went through the rubric and explained what parts were done and not done.
 
 Lastly, we're setting up a more consistent meeting schedule for sprint 3, due to complications we were unable to meet much throughout this sprint.
 
+## Sprint Retrospective with Tutor
+
+The Wiki Meeting Minutes wasn’t entirely correctly set up, the tutor goes over the proper format for it and cleared up some confusion related to it. Shan updated the meeting minutes.
+
+For the backlog we want it to be in the format "Who, what, why?".
+
+Our User Stores had all 3 of those, but the ordering of it was abnormal and it's just better to have it in the correct order of "Who, what, why?"
+
+The Software Architecture section needed 5 diagrams, one for each view and ours only has 1. Tawanda needs to fix this and create the rest of the diagrams for this section.
+
+We only have 5/7 people on the current GitHub page who has made a contribution, everyone should try to make at least one commit to show that everyone is partaking in the project and actively part of it.
+
+Otherwise the rest of the meeting was spent going over various things we've done in this sprint that the tutor didn't have a problem with or felt was correct (GitHub, Taiga, our actual website etc.)
+
 # Sprint Review
 
 # Daily Scrum
@@ -122,10 +134,10 @@ This meeting was spent discussing who will have which roles going into Sprint 2
 _Roles being assigned_
 * Proof of scrum: Shan
 * Requirement Analysis: William
-* Software Architecture and Design: Shan + Tawanda
+* Software Architecture and Design: Tawanda
 * Software Sprint: Yaakov + Moshe
 * Continious Integration: Shlomo
-* Test Driven Development: Shlomo + Tawanda + Sisonke + Shan? and maybe more people in the future
+* Test Driven Development: Shlomo + Sisonke and more people in the future since this is one of the last steps and can easily be seperated among many people
 * Project Polish: Everyone
 
 ***
