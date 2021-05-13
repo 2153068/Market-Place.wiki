@@ -1,5 +1,4 @@
-# Scrum backlog refinement + Sprint planning
-_6 April 2021_
+# Scrum backlog refinement
 
 **Members present:**
 
@@ -15,12 +14,6 @@ _6 April 2021_
 **Members missing:**
 
 None
-
-[Scrum discord meeting proof](https://docdro.id/xXG5h1S)
-
-[Discord Homepage planning](https://docdro.id/26tfl5D)
-
-[Discord Registration and Login planning](https://docdro.id/1Uzf5Ae)
 
 ### Meeting Recap
 
@@ -80,6 +73,30 @@ Use GitHub for version control.
 If the user gives the correct login: Take them to the home screen. Wrong logins: Return an alert to the browser. Homepage doesn’t need to be done for Sprint 1, but it’s highly recommended we at least start on its user story and we should have one for now even if it’s only a blank page with the words “Home screen”. 
 
 Most people use a GraphQL/Key based database, but a relational database is much easier. 
+
+# Sprint planning
+_6 April 2021_
+
+**Members present:**
+
+* Rylan Perumal (instructor)
+* Shlomo Brill
+* Moshe Brill
+* Sithole Tawanda
+* Shan O’Neil (minutes writer)
+* Sisonke Msezane
+* Yaakov Brill
+* Vusumzi Booi (meetings organiser)
+
+**Members missing:**
+
+None
+
+[Scrum discord meeting proof](https://docdro.id/xXG5h1S)
+
+[Discord Homepage planning](https://docdro.id/26tfl5D)
+
+[Discord Registration and Login planning](https://docdro.id/1Uzf5Ae)
 
 # Sprint Planning Part 2
 _09-April-2021_
