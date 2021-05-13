@@ -98,6 +98,8 @@ Lastly, we're setting up a more consistent meeting schedule for sprint 3, due to
 
 # Sprint Review
 
+_09 May 2021_
+
 **Members present:**
 
 * Shlomo Brill
