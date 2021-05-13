@@ -96,7 +96,7 @@ We went through the rubric and explained what parts were done and not done.
 
 Lastly, we're setting up a more consistent meeting schedule for sprint 3, due to complications we were unable to meet much throughout this sprint.
 
-## Sprint Retrospective with Tutor
+# Sprint Review
 
 **Members present:**
 
@@ -106,6 +106,7 @@ Lastly, we're setting up a more consistent meeting schedule for sprint 3, due to
 * Vusumzi Booi
 * Sisonke Msezane
 * Sithole Tawanda
+* Ahmad Soni (Tutor)
 
 **Members missing:**
 
@@ -122,8 +123,6 @@ The Software Architecture section needed 5 diagrams, one for each view and ours 
 We only have 5/7 people on the current GitHub page who has made a contribution, everyone should try to make at least one commit to show that everyone is partaking in the project and actively part of it.
 
 Otherwise the rest of the meeting was spent going over various things we've done in this sprint that the tutor didn't have a problem with or felt was correct (GitHub, Taiga, our actual website etc.)
-
-# Sprint Review
 
 # Daily Scrum
 
