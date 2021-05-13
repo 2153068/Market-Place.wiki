@@ -1,6 +1,7 @@
 # Sprint Planning
 
-_114 May 2021_
+## Sprint Planning part 2
+_14 May 2021_
 
 **Members present:**
 
