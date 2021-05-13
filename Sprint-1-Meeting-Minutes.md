@@ -1,4 +1,4 @@
- # Sprint planning
+ # Sprint Planning
 _6 April 2021_
 
 **Members present:**
