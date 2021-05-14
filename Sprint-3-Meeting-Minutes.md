@@ -1,5 +1,60 @@
 # Sprint Planning
 
+_13 May 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi
+* Sisonke Msezane
+* Sithole Tawanda
+* Moshe Brill
+* Rylan Perumal (lecturer)
+
+**Members missing:**
+
+So far so good
+
+Add the username of whoever is logged in next to the user icon and make the user button clickable and add a logout button to there (instead of where it is currently) OR we can keep the logout button to where it is currently.
+
+Next, we want to add a add to cart page
+
+We want to display it in some sort of list structure where each list item contains a small version of the picture, the price and the quantity and with the quantity you want the user to be able to add/minus quantity of the stock and a remove button from the cart.
+
+We want these changes on the cart to be reflected on the database, like a temporary database and only if the user confirms the order do we make changes to database, so this should be a temporary place to store any potential changes to the database and we want it so that if the user logouts when they login again another time the items on their cart will still be there and they continue their purchasing.
+
+All the products on the database and website are currently just “Product 1, Product 2 etc.” we need to label all this data and give things proper names (This isn’t a user story, and it’s useful to do)
+
+Another suggestion that Rylan has for our testing to set the amount of stock of each item to be really high, as well as the user’s credits to be really high so we don’t have to worry about those things while testing for the time being.
+
+After the cart page the user needs to proceed to the checkout page where the user can input all their important purchase details (Rylan specifically focused on the delivery address when talking about it in the meeting) and after that be able to complete the order and we will mark it off on our database that the items were purchased and will go to a specified address. 
+
+Cart features (User stories):
+* Ability to add an item to the cart
+* As a user view the items, I’ve added to my cart
+* Increment/Decrement amount of product selected 
+* Remove items from the cart
+
+After that we can think about how we want to capture the user’s delivery details. Rylan describes a system where like we can remember the last 3 addresses a user uses, but states this can be a down the line later user story that doesn’t need to be implemented yet.
+
+Our main priority would be to allow the user to enter a delivery address and after that stage the user needs to be able to purchase the products.
+
+We want an order history table (what items the user has bought; what items has been bought on our site in general)
+
+Want to use a credit/money check system (To check if they’re able to afford a purchase)
+
+For the time being we’ll just assume users have infinite number, but we should so long code things with checks for if the user has enough money or not to make things easier later down the line.
+
+Check whether or not a user can buy an item or not (And after every purchase decrement the amount of money the user has)
+
+So, with the address thing for this Sprint, we have 5 user stories for this sprint, and the purchase thing is an optional extra (Backlog) that we can work on if we finish the 5 user stories for this Sprint and have time left, we can do the purchase things next (We need to do it eventually though, it’s just not required for this Sprint)
+
+For now, don’t worry about user’s money/credits, later down the line we’ll figure out a better process of handling it. (We aren’t going to do a payment plugin right now, but maybe later on in 2nd Semester)
+
+If the user doesn’t have enough money, we want to send them a warning message (But only when they choose to pay)
+
 ## Sprint Planning part 2
 _14 May 2021_
 
