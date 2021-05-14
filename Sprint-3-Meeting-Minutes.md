@@ -15,6 +15,8 @@ _13 May 2021_
 
 **Members missing:**
 
+* None
+
 So far so good
 
 Add the username of whoever is logged in next to the user icon and make the user button clickable and add a logout button to there (instead of where it is currently) OR we can keep the logout button to where it is currently.
@@ -70,6 +72,8 @@ _14 May 2021_
 
 
 **Members missing:**
+
+* None
 
 We started the meeting by checking up on some things from Sprint 2 that weren’t quite done when we last met and just made sure everything is correct and updated
 
