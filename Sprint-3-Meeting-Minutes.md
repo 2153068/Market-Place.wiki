@@ -98,8 +98,6 @@ Add to cart + Checkout wiki page
 
 # Sprint Retrospective
 
-## Sprint Retrospective with Tutor
-
 # Sprint Review
 
 # Daily Scrum
