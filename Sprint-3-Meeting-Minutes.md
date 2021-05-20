@@ -101,3 +101,59 @@ Add to cart + Checkout wiki page
 # Sprint Review
 
 # Daily Scrum
+
+_16 May 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi
+* Sisonke Msezane
+* Sithole Tawanda
+* Moshe Brill
+
+
+**Members missing:**
+
+* Vusumzi Booi
+
+Discussed how things are going
+
+Shlomo first said that Shan + Shlomo will probably only finish the testing by Thursday
+
+Tawanda managed to set up the code on visual so he can start working on the software sprint
+
+Tawanda doesn’t know what to do for the software architecture and will ask Rylan
+
+We briefly discussed what other people in the group have done, asked if anyone needs help etc.
+
+We also scheduled another meeting for Next week Thursday at 11pm
+
+Shlomo + Sisonke will be setting up GitHub + Visual studio tonight at 10pm
+
+***
+
+_20 May 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi
+* Sithole Tawanda
+* Moshe Brill
+
+
+**Members missing:**
+
+* Vusumzi Booi
+* Sisonke Msezane
+
+From Shlomo + Shan: The github build from the previous sprint is running, we have some confusion on the TDD but will work it out and get it done before the Sprint ends
+
+From Tawanda: He has been working on the Software Architecture and asked the other two assigned to it (William + Sisonke) haven’t been assigned work yet, he is unsure if the diagrams are correct or not and plans to assign the work to both of them later. 
+
+From Yaakov + Moshe: They’ve been working on the sprint code and should hopefully be done with it soon. The others assigned to it are yet to help with the coding but it is secondary to their focus in the product.
