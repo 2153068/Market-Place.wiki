@@ -113,6 +113,8 @@ _14 May 2021_
 
 Going into Sprint 3 we added a few items to our backlog, specifically an Order History page, Purchase verification and a clickable user button.
 
+The Purchase verification specifically refers to implementing a credit system that allows users to buy credits and use those credits to buy items and if they don't have enough credits they won't be allowed to proceed to checkout.
+
 We also moved some of the backlog from Sprint 2 to be User Stories in Sprint 3 specifically The Add to cart button and add to cart page.
 
 # Sprint Retrospective
