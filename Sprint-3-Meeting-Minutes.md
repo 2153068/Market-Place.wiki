@@ -119,6 +119,46 @@ We also moved some of the backlog from Sprint 2 to be User Stories in Sprint 3 s
 
 # Sprint Retrospective
 
+_24 May 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi
+* Sisonke Msezane
+* Sithole Tawanda
+* Moshe Brill
+* Ahmad Soni (Tutor)
+
+**Members missing:**
+
+* None
+
+We’re starting the meeting off by going through our sprint meetings then we’re going through the user stories + backlog.
+
+The meetings + user stories + backlog looked good, Soni didn’t have any problems with it.
+
+We needed 7 diagrams for software architecture. 6 of the 7 were on the GitHub, and the Architecture Diagram was wrong. Tawanda did all of these
+Sisonke did an Activity Diagram and Sequence Diagram that Soni said both were good.
+
+Soni tells us to remove the Architecture diagram and upload the proper 7 diagrams (The two from Sisonke) and to polish the diagrams (Like fixing spelling errors).
+
+The software architecture section is otherwise fine.
+
+Next we showed Soni our website so that he can compare the user stories and what we actually did to see if we did all User Stories. Soni has a problem with the “Display Username” user story because it’s a bit “thin” to do, but if Rylan gave it to us it’s probably fine.
+
+Next was the testing development and this part needs a lot of work, we need to write tests for each user story and currently the members working on it have no idea how to proceed forward. We need to have the tests done before Sprint 4 (Our last Sprint).
+
+Main things to work on for final release:
+* Get our testing done.
+* Everything we’ve learned up until now needs to be applied for all 4 Sprints
+* Update our Software Architecture Diagrams for the last Sprint
+* Code Coverage needs to be 80%+ for full marks
+
+***
+
 # Sprint Review
 
 # Daily Scrum
