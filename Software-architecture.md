@@ -53,16 +53,19 @@ The Storage layer has the classes that saves the user information, the list of p
 ![](https://raw.githubusercontent.com/2109688/Market-place/aa4b94bc64c10157b8945891b387174d66c81bf3/Untitled%20Diagram.png)
 
 # Use Case Diagram
-![](https://github.com/2153068/Market-Place/blob/d5706df425fa7ba4ed31bd22d236cf7af2a5e509/Use%20case%20diagram.png)
+![](https://github.com/2153068/Market-Place/blob/c61fb4ecc1b78d562e00e5f3f5a85688ccb11ec8/Use%20case%20diagram.png)
 
 # Process Diagram
 ![](https://github.com/2153068/Market-Place/blob/d5706df425fa7ba4ed31bd22d236cf7af2a5e509/Process.png)
 
 # Development Diagram
-![](https://github.com/2153068/Market-Place/blob/3d86e946e2be88d3679a9c226293dae8867476c3/development.png)
+![](https://github.com/2153068/Market-Place/blob/c61fb4ecc1b78d562e00e5f3f5a85688ccb11ec8/development.png)
 
-# Logical Diagram
-![](https://github.com/2153068/Market-Place/blob/d5706df425fa7ba4ed31bd22d236cf7af2a5e509/Logical.png)
+# Logical Class Diagram
+![](https://github.com/2153068/Market-Place/blob/c61fb4ecc1b78d562e00e5f3f5a85688ccb11ec8/Logical%20view%20(class%20diagram).png)
+
+# Logical State Diagram
+![](https://github.com/2153068/Market-Place/blob/c61fb4ecc1b78d562e00e5f3f5a85688ccb11ec8/Logical%20View%20(State%20Diagram).png)
 
 # Physical Diagram
-![](https://github.com/2153068/Market-Place/blob/d5706df425fa7ba4ed31bd22d236cf7af2a5e509/physical.png)
+![](https://github.com/2153068/Market-Place/blob/c61fb4ecc1b78d562e00e5f3f5a85688ccb11ec8/physical.png
