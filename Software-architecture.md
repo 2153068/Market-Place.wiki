@@ -68,4 +68,4 @@ The Storage layer has the classes that saves the user information, the list of p
 ![](https://github.com/2153068/Market-Place/blob/c61fb4ecc1b78d562e00e5f3f5a85688ccb11ec8/Logical%20View%20(State%20Diagram).png)
 
 # Physical Diagram
-![](https://github.com/2153068/Market-Place/blob/c61fb4ecc1b78d562e00e5f3f5a85688ccb11ec8/physical.png
+![](https://github.com/2153068/Market-Place/blob/c61fb4ecc1b78d562e00e5f3f5a85688ccb11ec8/physical.png)
