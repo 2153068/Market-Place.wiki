@@ -142,7 +142,6 @@ _20 May 2021_
 * Shlomo Brill
 * Shan O’Neil (minutes writer)
 * Yaakov Brill
-* Vusumzi Booi
 * Sithole Tawanda
 * Moshe Brill
 
@@ -157,3 +156,24 @@ From Shlomo + Shan: The github build from the previous sprint is running, we hav
 From Tawanda: He has been working on the Software Architecture and asked the other two assigned to it (William + Sisonke) haven’t been assigned work yet, he is unsure if the diagrams are correct or not and plans to assign the work to both of them later. 
 
 From Yaakov + Moshe: They’ve been working on the sprint code and should hopefully be done with it soon. The others assigned to it are yet to help with the coding but it is secondary to their focus in the product.
+
+***
+
+_23 May 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Moshe Brill
+
+
+**Members missing:**
+
+* Sithole Tawanda
+* Vusumzi Booi
+* Sisonke Msezane
+
+Meeting cancelled due to not enough members showing up.
+Shan and Shlomo met afterwards to discuss code coverage and how to create proper test cases.
