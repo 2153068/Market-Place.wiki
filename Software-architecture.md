@@ -49,9 +49,6 @@ The process layer has all the classes that executes all the information retrieve
 The Storage layer has the classes that saves the user information, the list of products that are available and the list of orders made.
 
 
-# Architecture diagram
-![](https://raw.githubusercontent.com/2109688/Market-place/aa4b94bc64c10157b8945891b387174d66c81bf3/Untitled%20Diagram.png)
-
 # Use Case Diagram
 ![](https://github.com/2153068/Market-Place/blob/c61fb4ecc1b78d562e00e5f3f5a85688ccb11ec8/Use%20case%20diagram.png)
 
