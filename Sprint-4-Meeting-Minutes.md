@@ -35,7 +35,101 @@ The order history needs to have the product name, picture and the address the pr
 
 We finished the meeting off by just asking some general questions like about the TDD or Code Coverage.
 
+## Planning part 2
+
+_28 May 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi
+* Sisonke Msezane
+* Sithole Tawanda
+* Moshe Brill
+
+**Members missing:**
+
+* None
+
+Roles:
+* Proof of Scrum: Shan
+* Requirements Analysis Document: William
+* Software Architecture and Design: Tawanda + Sisonke
+* Software Sprint: Yaakov + Moshe
+* Continuous Integration: Shlomo + Shan + Sisonke? + William?
+* Test Driven Development: Shlomo + Shan + Sisonke? + William?
+* Project Polish: Everyone
+
 # Backlog Refinement
+
+_28 May 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi
+* Sisonke Msezane
+* Sithole Tawanda
+* Moshe Brill
+
+**Members missing:**
+
+* None
+
+We'll be moving the Order History and Purchase verification from the backlog to a user story as well.
+Clickable user button is still in the backlog.
+
 # Sprint Retrospective
+
+_28 May 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi
+* Sisonke Msezane
+* Sithole Tawanda
+* Moshe Brill
+
+**Members missing:**
+
+* None
+
+William: Said he was late for lots of meetings and had some internet issues and wants to fix that. He wants to try and fix that going forward in this Sprint. Willian doesn’t like how we’re going about the coding currently and feels like we aren’t communicating things well enough and he can’t properly work under these conditions. He wants to change how we handle the software sprint going forward so work can be properly distributed among the coders for that Sprint.
+
+Yaakov and William had a back and forth about how to fix the coding part of this specifically, and set up a plan for how they want to deal with Sprint 4 to fix the coding problem and have communication be better.
+
+We set up a new even busier meeting schedule for Sprint 4 so we meet up more often and make sure EVERYTHING gets done before the sprint ends.
+
 # Sprint Review
 # Daily Scrum
+
+_30 May 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi
+* Sisonke Msezane
+* Sithole Tawanda
+* Moshe Brill
+
+**Members missing:**
+
+* None
+
+We quickly talked about anything people have done so far and we want everyone to get started by at least today, so we’re going to split into groups now on discord and start working together for an hour or so to at least get something done.
+
+We split the groups into TDD (Testing)/Coding/Diagrams and Meeting 
+* TDD: Testing
+* Coding: Sprint Coding
+* Diagrams: Software Architecture
+* Meeting: Meeting Minutes
