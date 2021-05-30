@@ -53,6 +53,8 @@ _28 May 2021_
 
 * None
 
+We'll be assigning roles to everyone again for this Sprint.
+
 Roles:
 * Proof of Scrum: Shan
 * Requirements Analysis Document: William
