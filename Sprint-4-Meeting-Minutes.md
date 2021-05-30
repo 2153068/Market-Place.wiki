@@ -81,6 +81,7 @@ _28 May 2021_
 * None
 
 We'll be moving the Order History and Purchase verification from the backlog to a user story as well.
+
 Clickable user button is still in the backlog.
 
 # Sprint Retrospective
