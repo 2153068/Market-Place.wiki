@@ -137,7 +137,11 @@ We split the groups into TDD (Testing)/Coding/Diagrams and Meeting
 * Diagrams: Software Architecture
 * Meeting: Meeting Minutes
 
-_30 May 2021_
+__02 June 2021__
+
+Meeting cancelled due to members wanting extra time to work on other courses.
+
+_03 June 2021_
 
 **Members present:**
 
