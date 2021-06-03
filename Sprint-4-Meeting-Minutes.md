@@ -165,4 +165,6 @@ For this scrum we split up into groups so that everyone can work together on the
 
 Yaakov: Connected the code to GitHub so he can upload his code easier and faster.
 
-We discussed a bit what each person did up until this meeting, due to sound problems on my side I wasn’t fully able to hear everything, afterwards we discussed the plan for the rest of the night (Splitting into groups to do each individual part that we’re working on) + what we want to get done before Sprint 4 ends on Monday as well as the mark distribution for this course and how we have an additional week after Monday to get our final done and have the best possible product.
+We discussed a bit what each person did up until this meeting, due to sound problems on my side I wasn’t fully able to hear everything, afterwards we discussed the plan for the rest of the night (Splitting into groups to do each individual part that we’re working on).
+
+We discussed what we want to get done before Sprint 4 ends on Monday as well as the mark distribution for this course and how we have an additional week after Monday to get our final done and have the best possible product.
