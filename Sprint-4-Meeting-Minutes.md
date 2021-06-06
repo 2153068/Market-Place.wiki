@@ -111,6 +111,22 @@ Yaakov and William had a back and forth about how to fix the coding part of this
 We set up a new even busier meeting schedule for Sprint 4 so we meet up more often and make sure EVERYTHING gets done before the sprint ends.
 
 # Sprint Review
+
+_06 June 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Moshe Brill
+
+**Members missing:**
+
+* Sisonke Msezane
+* Vusumzi Booi
+* Sithole Tawanda
+
 # Daily Scrum
 
 _30 May 2021_
