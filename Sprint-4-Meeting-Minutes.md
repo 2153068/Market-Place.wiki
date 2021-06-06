@@ -84,7 +84,9 @@ _28 May 2021_
 
 We'll be moving the Order History and Purchase verification from the backlog to a user story as well.
 
-Clickable user button is still in the backlog.
+We still have Clickable user button in the backlog if we finish the above user stories and all other new user stories.
+
+As this is the last Sprint and we want to have a complete product ready for the client by the end of this Sprint, we aren't adding anything more to the backlog that we'll do in a later Sprint due to us realistically not being able to get anything more done then what is currently in the backlog.
 
 # Sprint Retrospective
 
