@@ -127,6 +127,14 @@ _06 June 2021_
 * Vusumzi Booi
 * Sithole Tawanda
 
+We spent the start of this meeting going through the Market Place web app to show how the app functions and works, then everyone was asked to give their input (if any) on the web app and give a review for this Sprint.
+
+Shan: Is extremely satisfied with the Market Place app and think it looks extremely good and very closely resembles proper well known market place apps like Amazon and Takealot. The market place is extremely functional and with more features can grow into being an extremely good product, as well as fulfilling the requirements of the client.
+
+Yaakov: Thinks we're on the right track and is happy with our progress and work on this Sprint, he feels like we started the Sprint a bit shaky but we've done an excellent catch up and is excited to submit our product to the client on the 7th of June and thinks it will go well.
+
+Moshe: Thinks the product is looking good, the database is well setup and can work on even bigger projects/data and the Website has all the functionalities that the client wanted and some extra functionality to it.
+
 # Daily Scrum
 
 _30 May 2021_
