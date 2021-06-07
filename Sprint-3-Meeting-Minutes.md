@@ -117,7 +117,7 @@ The Purchase verification specifically refers to implementing a credit system th
 
 We also moved some of the backlog from Sprint 2 to be User Stories in Sprint 3 specifically The Add to cart button and add to cart page.
 
-# Sprint Retrospective
+# Sprint Retrospective with Tutor
 
 _24 May 2021_
 
@@ -158,6 +158,30 @@ Main things to work on for final release:
 * Code Coverage needs to be 80%+ for full marks
 
 ***
+
+## Sprint Retrospective
+
+_28 May 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi
+* Sisonke Msezane
+* Sithole Tawanda
+* Moshe Brill
+
+**Members missing:**
+
+* None
+
+William: Said he was late for lots of meetings and had some internet issues and wants to fix that. He wants to try and fix that going forward in this Sprint. Willian doesn’t like how we’re going about the coding currently and feels like we aren’t communicating things well enough and he can’t properly work under these conditions. He wants to change how we handle the software sprint going forward so work can be properly distributed among the coders for that Sprint.
+
+Yaakov and William had a back and forth about how to fix the coding part of this specifically, and set up a plan for how they want to deal with Sprint 4 to fix the coding problem and have communication be better.
+
+We set up a new even busier meeting schedule for Sprint 4 so we meet up more often and make sure EVERYTHING gets done before the sprint ends.
 
 # Sprint Review
 
