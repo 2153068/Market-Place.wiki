@@ -122,22 +122,6 @@ We need to go back and fix some mistakes from the old Sprints, some of the thing
 
 Overall we can add and expand the Wiki outside of the Meetings.
 
-**Members present:**
-
-* Shlomo Brill
-* Shan O’Neil (minutes writer)
-* Yaakov Brill
-* Moshe Brill
-* Sisonke Msezane
-* Vusumzi Booi
-* Ahmad Soni (Tutor)
-
-**Members missing:**
-
-* Sithole Tawanda
-
-
-
 # Sprint Review
 
 _06 June 2021_
