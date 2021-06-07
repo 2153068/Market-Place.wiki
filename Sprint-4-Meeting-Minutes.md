@@ -90,6 +90,24 @@ As this is the last Sprint and we want to have a complete product ready for the 
 
 # Sprint Retrospective
 
+_07 June 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Moshe Brill
+* Sisonke Msezane
+* Vusumzi Booi
+* Ahmad Soni (Tutor)
+
+**Members missing:**
+
+* Sithole Tawanda
+
+
+
 # Sprint Review
 
 _06 June 2021_
