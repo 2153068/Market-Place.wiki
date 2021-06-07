@@ -97,6 +97,36 @@ _07 June 2021_
 * Shlomo Brill
 * Shan O’Neil (minutes writer)
 * Yaakov Brill
+* Vusumzi Booi
+* Sisonke Msezane
+* Moshe Brill
+* Ahmad Soni (Tutor)
+
+**Members missing:**
+
+* Sithole Tawanda
+
+Retrospective comes always after the review, otherwise the meetings seem good for this Sprint.
+
+The user stories for this Sprint seemed good except they looked like they were written by different people, we should update them to have them all be in the same format.
+
+The diagrams look good and everything is there.
+
+We showed that we did all the user stories for this Sprint to Soni.
+
+Everything we did on the market place is complete and Soni seemed happy with it.
+
+Next, we showed various parts of our GitHub, our code coverage (Our coverage is too low right now) our contributions and anything else important related to GitHub.
+
+We need to go back and fix some mistakes from the old Sprints, some of the things that were wrong in the first Sprints were the Meetings and the code coverage Badge, Shan has changed the meetings since but it hasn’t been checked again and we’ve added a code coverage badge since.
+
+Overall we can add and expand the Wiki outside of the Meetings.
+
+**Members present:**
+
+* Shlomo Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
 * Moshe Brill
 * Sisonke Msezane
 * Vusumzi Booi
