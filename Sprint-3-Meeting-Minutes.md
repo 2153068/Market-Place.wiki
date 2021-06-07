@@ -157,8 +157,6 @@ Main things to work on for final release:
 * Update our Software Architecture Diagrams for the last Sprint
 * Code Coverage needs to be 80%+ for full marks
 
-***
-
 ## Sprint Retrospective
 
 _28 May 2021_
