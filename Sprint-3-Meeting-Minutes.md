@@ -117,6 +117,35 @@ The Purchase verification specifically refers to implementing a credit system th
 
 We also moved some of the backlog from Sprint 2 to be User Stories in Sprint 3 specifically The Add to cart button and add to cart page.
 
+# Sprint Review
+
+_27 May 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi
+* Sisonke Msezane
+* Sithole Tawanda
+* Moshe Brill
+* Rylan Perumal (lecturer)
+
+**Members missing:**
+
+* None
+
+We started the meeting off by showing Rylan what we’ve worked on so far and finished in Sprint 3 as well as some parts of the backlog we started working towards but didn’t finish yet.
+
+We then showed Rylan our Tai.ga page and what we’ve done on there.
+
+Rylan seemed to like what we’ve done so far and had no massive qualms, he also asked where we were hosting our webpage and when we said it’s on firebase he was happy with that.
+
+Rylan asked us about our incomplete checkout button and what it does currently, and currently it doesn’t work perfectly, it doesn’t 100% remember the items from the cart and it doesn’t check the prices properly, but Rylan is okay with it not working yet since it wasn’t for this Sprint.
+
+Overall Rylan seemed quite happy with our Product so far.
+
 # Sprint Retrospective with Tutor
 
 _24 May 2021_
@@ -180,35 +209,6 @@ William: Said he was late for lots of meetings and had some internet issues and 
 Yaakov and William had a back and forth about how to fix the coding part of this specifically, and set up a plan for how they want to deal with Sprint 4 to fix the coding problem and have communication be better.
 
 We set up a new even busier meeting schedule for Sprint 4 so we meet up more often and make sure EVERYTHING gets done before the sprint ends.
-
-# Sprint Review
-
-_27 May 2021_
-
-**Members present:**
-
-* Shlomo Brill
-* Shan O’Neil (minutes writer)
-* Yaakov Brill
-* Vusumzi Booi
-* Sisonke Msezane
-* Sithole Tawanda
-* Moshe Brill
-* Rylan Perumal (lecturer)
-
-**Members missing:**
-
-* None
-
-We started the meeting off by showing Rylan what we’ve worked on so far and finished in Sprint 3 as well as some parts of the backlog we started working towards but didn’t finish yet.
-
-We then showed Rylan our Tai.ga page and what we’ve done on there.
-
-Rylan seemed to like what we’ve done so far and had no massive qualms, he also asked where we were hosting our webpage and when we said it’s on firebase he was happy with that.
-
-Rylan asked us about our incomplete checkout button and what it does currently, and currently it doesn’t work perfectly, it doesn’t 100% remember the items from the cart and it doesn’t check the prices properly, but Rylan is okay with it not working yet since it wasn’t for this Sprint.
-
-Overall Rylan seemed quite happy with our Product so far.
 
 # Daily Scrum
 
