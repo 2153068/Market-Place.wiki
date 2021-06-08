@@ -88,6 +88,31 @@ We still have Clickable user button in the backlog if we finish the above user s
 
 As this is the last Sprint and we want to have a complete product ready for the client by the end of this Sprint, we aren't adding anything more to the backlog that we'll do in a later Sprint due to us realistically not being able to get anything more done then what is currently in the backlog.
 
+# Sprint Review
+
+_06 June 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Moshe Brill
+
+**Members missing:**
+
+* Sisonke Msezane
+* Vusumzi Booi
+* Sithole Tawanda
+
+We spent the start of this meeting going through the Market Place web app to show how the app functions and works, then everyone was asked to give their input (if any) on the web app and give a review for this Sprint.
+
+Shan: Is extremely satisfied with the Market Place app and think it looks extremely good and very closely resembles proper well known market place apps like Amazon and Takealot. The market place is extremely functional and with more features can grow into being an extremely good product, as well as fulfilling the requirements of the client.
+
+Yaakov: Thinks we're on the right track and is happy with our progress and work on this Sprint, he feels like we started the Sprint a bit shaky but we've done an excellent catch up and is excited to submit our product to the client on the 7th of June and thinks it will go well.
+
+Moshe: Thinks the product is looking good, the database is well setup and can work on even bigger projects/data and the Website has all the functionalities that the client wanted and some extra functionality to it.
+
 # Sprint Retrospective
 
 _07 June 2021_
@@ -121,31 +146,6 @@ Next, we showed various parts of our GitHub, our code coverage (Our coverage is 
 We need to go back and fix some mistakes from the old Sprints, some of the things that were wrong in the first Sprints were the Meetings and the code coverage Badge, Shan has changed the meetings since but it hasn’t been checked again and we’ve added a code coverage badge since.
 
 Overall we can add and expand the Wiki outside of the Meetings.
-
-# Sprint Review
-
-_06 June 2021_
-
-**Members present:**
-
-* Shlomo Brill
-* Shan O’Neil (minutes writer)
-* Yaakov Brill
-* Moshe Brill
-
-**Members missing:**
-
-* Sisonke Msezane
-* Vusumzi Booi
-* Sithole Tawanda
-
-We spent the start of this meeting going through the Market Place web app to show how the app functions and works, then everyone was asked to give their input (if any) on the web app and give a review for this Sprint.
-
-Shan: Is extremely satisfied with the Market Place app and think it looks extremely good and very closely resembles proper well known market place apps like Amazon and Takealot. The market place is extremely functional and with more features can grow into being an extremely good product, as well as fulfilling the requirements of the client.
-
-Yaakov: Thinks we're on the right track and is happy with our progress and work on this Sprint, he feels like we started the Sprint a bit shaky but we've done an excellent catch up and is excited to submit our product to the client on the 7th of June and thinks it will go well.
-
-Moshe: Thinks the product is looking good, the database is well setup and can work on even bigger projects/data and the Website has all the functionalities that the client wanted and some extra functionality to it.
 
 # Daily Scrum
 
