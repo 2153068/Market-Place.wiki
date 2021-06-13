@@ -230,3 +230,33 @@ Shlomo: Has been writing test cases for Sprint 1 and is finishing up the rest of
 Shan: Has been working on the GitHub + Will help Shlomo for the rest of the test cases.
 
 Yaakov is offering to help Shlomo + Shan with the testing once he finishes his coding part if he still has time left afterwards.
+
+***
+
+_03 June 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi
+* Sithole Tawanda
+* Moshe Brill
+* Sisonke Msezane
+
+**Members missing:**
+
+* None
+
+Just a meeting to check how far/done everyone is:
+
+For Sprint Coding: Basically done, maybe minor bugs but it’s basically done
+
+For TDD: We've recently made a breakthrough on how testing with firebase, and can run tests now on the firebase. Our coverage is too low (Currently only 40% instead of the full marks 80%) but this shouldn't take too long to fix
+
+For Meeting Minutes: No one gave me any sort of feedback on it after asking about the retrospectives/review meetings, but it should be fine
+
+For Architecture Diagrams: Couple of mistakes that are being worked on fixing
+
+We then discussed the submission and presentation with Rylan, as well as some of the problems we’ll be presented with like some members being unable to speak and talking to Rylan about it.
