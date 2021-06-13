@@ -233,7 +233,7 @@ Yaakov is offering to help Shlomo + Shan with the testing once he finishes his c
 
 ***
 
-_03 June 2021_
+_13 June 2021_
 
 **Members present:**
 
