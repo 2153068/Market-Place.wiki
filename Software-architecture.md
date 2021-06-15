@@ -14,7 +14,6 @@ The Market-place is an online store, designed to help people access products eas
 - view product and add to cart
 - clear cart
 - add delivery location
-- add contact details 
 - check-out product
 
 
@@ -30,8 +29,6 @@ removes all the products that were previously selected by the user upon click
 ## Add delivery location
 User location entered is saved for delivery of the product purchased. The user will select one of the pick-up points already saved or will enter their own delivery location which will be saved in the database for future use
 
-## Add contact details
-Adds the contact number that will be used to contact user when product is being delivered or has arrived at pick-up point. Alternatively an email can be sent to the user.
 
 ## check-out product
 Upon selection, order is added to database, on list of products in line for delivery. An email is them sent to user to alert them when products leaves warehouse for delivery.
