@@ -260,3 +260,34 @@ For Meeting Minutes: No one gave me any sort of feedback on it after asking abou
 For Architecture Diagrams: Couple of mistakes that are being worked on fixing
 
 We then discussed the submission and presentation with Rylan, as well as some of the problems we’ll be presented with like some members being unable to speak and talking to Rylan about it.
+
+***
+
+_13 June 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Shan O’Neil (minutes writer)
+* Vusumzi Booi
+* Sithole Tawanda
+* Moshe Brill
+* Sisonke Msezane
+
+**Members missing:**
+
+* Yaakov Brill (Mentioned he can’t make it before the meeting)
+
+Quick meeting to discuss our progress.
+
+The software architecture has been updated.
+
+Software Sprint has finished their work.
+
+Testing is still coming along; we still are missing a lot of coverage but with everyone being done with their own parts we’ll try to come together and just finish it completely.
+
+Sisonke is having some problems accessing the wiki that we’re unsure of?
+
+Tawanda is asking for help from the Software Sprint people so he can make his diagrams more accurate.
+
+Overall everything seems to be coming together.
