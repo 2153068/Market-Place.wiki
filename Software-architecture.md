@@ -1,13 +1,13 @@
 ![](aa4b94bc64c10157b8945891b387174d66c81bf3)# INTRODUCTION :
-The Market-place is an online store, designed to help people access products easier. This document will provide an overview of market-place, the functionalities of it, decisions made to make it better and challenges faced when making the app
+The Market-place is an online store, designed to help people access products easier. This document will provide an overview of market-place, the functionalities of it, decisions made to make it better and constraints faced when making the application
 
 # GOALS AND CONSTRAINTS
-- The web-based app needs to be able to create and save profiles, thus be able to capture and save login details. The passwords saved need to be encrypted so user accounts can be saved.
+- The web-based app needs to be able to create and save profiles, thus be able to capture and save login details. The passwords saved needs to be encrypted for security in the system.
 - It needs to have a cart so that users can be able to add all the products they want to purchase and checkout at once.
 - It must have an online encrypted payment option, which might not be an easy task to achieve, so it will stick to payment on delivery at the moment.
 - Having all variety of product is also not easy achievable, so we will start will a small amount of product which will be added as time goes on.
 - Functionality that saves products user has checked before will be added provided there's time when the important functionalities are done.
-- It must be able to capture location and contact details.
+- It must be able to capture location and the contact details.
 
 # THE MARKET PLACE FUNCTIONALITIES
 - Registration and Login
@@ -19,7 +19,7 @@ The Market-place is an online store, designed to help people access products eas
 
 
 ## Registration and Login
-On registration, user must create profile, with an email address that does not exist in the system. The password entered by user upon registration must exceed a minimum number of characters which is then encrypted. The information is there saved on firebase. When user logs in, the information entered is compared to the information that was saved on firebase.
+Upon registration, a user must create profile, with an email address that does not exist in the system(unique-primary key). The password entered by user upon registration must exceed a minimum number of characters which is then encrypted. The information is then saved into firebase. When user logs in, the information entered is compared to the information that was saved in firebase.
 
 ## View product and add to cart
 The user is able to view the product at hand, see the price and see product description if available. The user must then add the product to cart if they wish to purchase it. 
