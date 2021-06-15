@@ -35,7 +35,7 @@ After the cart page the user needs to proceed to the checkout page where the use
 
 Cart features (User stories):
 * Ability to add an item to the cart
-* As a user view the items, I’ve added to my cart
+* As a user, view the items i have added to my cart
 * Increment/Decrement amount of product selected 
 * Remove items from the cart
 
