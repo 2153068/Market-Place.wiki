@@ -50,7 +50,7 @@ The Storage layer has the classes that saves the user information, the list of p
 
 
 # Use Case Diagram
-![]https://github.com/2153068/Market-Place/blob/cbedcd7428f83ccde364ff481f9ea62bf9ceebda/Use%20case%20diagram.png)
+![](https://github.com/2153068/Market-Place/blob/cbedcd7428f83ccde364ff481f9ea62bf9ceebda/Use%20case%20diagram.png)
 
 # Process View (Sequence Diagram)
 ![](https://github.com/2153068/Market-Place/blob/8cfa67cc3052ec7123aac6242b129a1a6d1d7699/Process%20view%20(sequence%20diagram).png)
