@@ -6,8 +6,9 @@ The Market-place is an online store, designed to help people access products eas
 - It needs to have a cart so that users can be able to add all the products they want to purchase and checkout at once.
 - It must have an online encrypted payment option, which might not be an easy task to achieve, so it will stick to payment on delivery at the moment.
 - Having all variety of product is also not easy achievable, so we will start will a small amount of product which will be added as time goes on.
-- Functionality that saves products user has checked before will be added provided there's time when the important functionalities are done.
-- It must be able to capture location and the contact details.
+- products should be saved to cut even if user logs out.
+- It must be able to capture location details.
+- User should be able to view history of previously purchased products
 
 # THE MARKET PLACE FUNCTIONALITIES
 - Registration and Login
@@ -15,6 +16,7 @@ The Market-place is an online store, designed to help people access products eas
 - clear cart
 - add delivery location
 - check-out product
+- view history
 
 
 ## Registration and Login
@@ -32,6 +34,9 @@ User location entered is saved for delivery of the product purchased. The user w
 
 ## check-out product
 Upon selection, order is added to database, on list of products in line for delivery. An email is them sent to user to alert them when products leaves warehouse for delivery.
+
+## view history
+after the user has made a purchase, the purchases made by the user should be added to history, so the user can be able to view all products previously purchased
 
 
 # Architecture overview
