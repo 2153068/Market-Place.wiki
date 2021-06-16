@@ -9,6 +9,8 @@ The Cart icon in the top navigation allows a user to have full control of all hi
 > A Remove Product button will allow a user to remove the selected product from the Cart.
 * Buy Now
 > The Buy Now button will take the user to the initial buying process. A price will be charged based on the latest full item list in the Cart.
+## Order history
+The order history button gives the user the option to view all previously purchased item. By click it you will be redirected to a order history page and you will find the list of the items you purchased
 
 
 # Product categories
